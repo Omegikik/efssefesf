@@ -1,0 +1,6 @@
+.head {
+background: #00f562;
+background: linear-gradient(90deg, rgba(0, 245, 98, 1) 0%, rgba(16, 232, 124, 1) 0%, rgba(0, 0, 255, 1) 100%);
+width: 100%;
+height: max-content;
+}
